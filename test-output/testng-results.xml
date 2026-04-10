@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Amazon launched sussesfully]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-04-10T08:05:40 IST" name="Suite" finished-at="2026-04-10T08:06:35 IST" duration-ms="55259">
+    <groups>
+    </groups>
+    <test started-at="2026-04-10T08:05:40 IST" name="Test" finished-at="2026-04-10T08:06:35 IST" duration-ms="55259">
+      <class name="project.automationproject.Testcase4_PaymentpageAmazon">
+        <test-method signature="productaddtocart()[pri:0, instance:project.automationproject.Testcase4_PaymentpageAmazon@233795b6]" started-at="2026-04-10T08:06:32 IST" name="productaddtocart" finished-at="2026-04-10T08:06:35 IST" duration-ms="3101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productaddtocart -->
+      </class> <!-- project.automationproject.Testcase4_PaymentpageAmazon -->
+      <class name="project.automationproject.Testcase2_SearchintoAmazon">
+        <test-method signature="searchproduct()[pri:0, instance:project.automationproject.Testcase2_SearchintoAmazon@77c2494c]" started-at="2026-04-10T08:06:02 IST" name="searchproduct" finished-at="2026-04-10T08:06:13 IST" duration-ms="11388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchproduct -->
+      </class> <!-- project.automationproject.Testcase2_SearchintoAmazon -->
+      <class name="project.automationproject.Testcase3_AddtocartoAmazon">
+        <test-method signature="productaddtocart()[pri:0, instance:project.automationproject.Testcase3_AddtocartoAmazon@f5958c9]" started-at="2026-04-10T08:06:13 IST" name="productaddtocart" finished-at="2026-04-10T08:06:32 IST" duration-ms="18599" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productaddtocart -->
+      </class> <!-- project.automationproject.Testcase3_AddtocartoAmazon -->
+      <class name="project.automationproject.Testcase1_logintoAmazon">
+        <test-method is-config="true" signature="Launchbrowser()[pri:0, instance:project.automationproject.Testcase1_logintoAmazon@229f66ed]" started-at="2026-04-10T08:05:40 IST" name="Launchbrowser" finished-at="2026-04-10T08:05:45 IST" duration-ms="5117" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Amazon launched sussesfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Launchbrowser -->
+        <test-method signature="clickonsigninoption()[pri:0, instance:project.automationproject.Testcase1_logintoAmazon@229f66ed]" started-at="2026-04-10T08:05:45 IST" name="clickonsigninoption" finished-at="2026-04-10T08:06:02 IST" duration-ms="16658" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonsigninoption -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project.automationproject.Testcase1_logintoAmazon@229f66ed]" started-at="2026-04-10T08:06:35 IST" name="quitBrowser" finished-at="2026-04-10T08:06:35 IST" duration-ms="294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- project.automationproject.Testcase1_logintoAmazon -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
